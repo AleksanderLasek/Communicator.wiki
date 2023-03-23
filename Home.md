@@ -1,0 +1,1 @@
+Our student's project named Chattly is a web application made using React - a JavaScript-based UI development library. Our goal is to make user-friendly online communicator which will allow to chat as well as exchanging images with friends or groups.
